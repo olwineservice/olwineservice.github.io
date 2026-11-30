@@ -22,7 +22,7 @@
       <p class="lead">Information on your device, optional contributions, AI processing, and credit management are handled separately.</p>
       <section lang="ko">
         <h2>개인정보 처리방침</h2>
-        <p><strong>갱신일:</strong> 2026-10-27</p>
+        <p><strong>갱신일:</strong> 2026-11-30</p>
         <p class="notice"><strong>회원·계정 삭제 안내:</strong> 무료 사용의 가입은 선택입니다. 회원 기능을 지원하는 앱에서 Google/Apple로 로그인할 수 있고, 앱 또는 <a class="inline-link" href="account-deletion.html">외부 계정 삭제 페이지</a>에서 같은 계정으로 인증한 뒤 탈퇴를 요청할 수 있습니다. 새 상품 판매는 준비 중이며 실제 구매 가능 여부는 앱에서 확인해 주세요.</p>
 
         <h3>1. 적용 범위와 처리 주체</h3>
@@ -30,13 +30,20 @@
         <p>로그인 전에는 회원 계정이나 AI 지갑을 자동 생성하지 않습니다. 기기의 와인·사진과 선택적 와인 데이터 제공은 회원 계정과 구분합니다.</p>
 
         <h3>2. 기기에 보관하는 정보와 권한</h3>
-        <p>와인, 셀러, 층·보관 위치, 구매·구매희망 정보, 시음 기록, 잔량, 개인 메모, 사진, QR 라벨 정보, 앱 설정, 로딩 이미지와 저장한 취향 분석은 기본적으로 기기에 보관합니다. 이 원본을 서버에 자동 백업하거나 여러 기기에 동기화하지 않습니다. 별도로 실행하거나 동의한 아래 기능에 필요한 정보만 각 경로로 전송합니다.</p>
-        <p>카메라·사진 접근은 사진 촬영·선택, QR 스캔과 AI 라벨용 사진 준비에 사용합니다. Android에서는 시스템 사진·파일 선택 도구로 사진을 고릅니다. 촬영 사진의 사진첩 저장을 켜거나 QR 이미지를 저장하면 저장 권한이 사용될 수 있습니다. 목표 시음 알림은 기기에서 예약하며 원격 알림용 식별 정보를 만들지 않습니다. GPS 위치나 연락처, 마이크, 광고 식별 정보는 요청하지 않습니다.</p>
+        <p>와인, 셀러, 층·보관 위치, 구매·구매희망 정보, 시음 기록, 잔량, 개인 메모, 사진, QR 라벨 정보, 앱 설정, 로딩 이미지와 저장한 취향 분석은 기본적으로 기기에 보관합니다. 로그인만으로 원본을 서버에 자동 백업하거나 다른 기기에 보내지 않습니다. 1.0.8부터 사용자가 별도로 연결한 두 기기의 동기화에는 아래 3-1항을 적용합니다. 별도로 실행하거나 동의한 아래 기능에 필요한 정보만 각 경로로 전송합니다.</p>
+        <p>카메라·사진 접근은 사진 촬영·선택, QR 스캔과 AI 라벨용 사진 준비에 사용합니다. Android에서는 시스템 사진·파일 선택 도구로 사진을 고릅니다. 촬영 사진의 사진첩 저장을 켜거나 QR 이미지를 저장하면 저장 권한이 사용될 수 있습니다. 목표 시음 알림은 기기에서 예약하며 원격 알림용 식별 정보를 만들지 않습니다. 기기 연결을 선택하면 iOS의 Bluetooth·로컬 네트워크, Android의 주변 기기·Wi-Fi 및 OS 버전에 따른 위치 권한을 기기 검색과 직접 전송에 사용할 수 있습니다. 앱은 이를 이용해 GPS 좌표나 이동 경로를 수집하지 않습니다. 연락처·마이크·광고 식별 정보는 요청하지 않습니다.</p>
         <p>처리되지 않은 앱 오류는 오류 종류, 발생 경로와 기기 내 경로를 제거한 스택 정보를 최근 20건까지 기기에 기록합니다. 오류 메시지와 사용자 입력값은 기록하지 않으며, 이 로그를 서버로 자동 전송하거나 수동 백업에 넣지 않습니다.</p>
 
         <h3>3. 백업, CSV와 사용자가 선택한 공유</h3>
         <p>통합 CSV에는 와인·시음 기록, 메모, 구매 정보와 와인별 보관 위치가 포함될 수 있지만 사진 파일, 셀러 구조와 앱 설정은 포함되지 않습니다. 수동 전체 백업에는 앱의 기록·설정, 저장된 AI 결과와 사용자가 선택한 사진·로딩 이미지가 포함될 수 있습니다. 외부 파일은 사용자가 선택한 저장 위치·공유 대상의 정책을 따르므로 안전하게 보관하고 필요 없을 때 직접 삭제해 주세요.</p>
         <p>CSV와 전체 백업에는 익명 제공 기록의 수정·삭제 권한 정보, AI 인증·지갑 복구용 비밀 정보, 서버 크레딧 잔액과 지급·차감 내역을 넣지 않습니다. 앱 백업 복구는 서버 크레딧이나 인증 상태를 복구하거나 과거 상태로 되돌리는 기능이 아닙니다.</p>
+
+        <h3>3-1. 선택적 기기 동기화 — 1.0.8부터</h3>
+        <p>동기화는 같은 OL~ WINE 계정으로 로그인한 두 기기에서 사용자가 연결을 시작한 경우에만 작동합니다. 회원 가입이나 로그인만으로 시작하지 않으며, 익명 와인 데이터 제공 동의와는 별개입니다. 기기 원본의 장기 서버 백업을 제공하는 기능은 아닙니다.</p>
+        <p>첫 연결과 재연결의 사진 포함 백업은 암호화한 파일로 기기끼리 직접 전달합니다. Apple 기기끼리는 AirDrop·시스템 파일 선택을, Android가 포함된 전송은 Google Nearby Connections를 사용합니다. 서버는 회원 ID, 앱이 생성한 임의 기기 등록 ID, 플랫폼, 연결 상태, 자료 지문·변경 순번·수신 확인 및 30분간 유효한 전송 준비 정보를 처리합니다. 등록 ID는 하드웨어 일련번호나 광고 ID가 아닙니다.</p>
+        <p>연결 후에는 변경·삭제한 와인 정보와 메모, 구입·구매희망 정보, 시음 기록, 셀러·층·자리, 잔량 보정, QR 정보, 정리 규칙 및 새로 참조한 사진이 회원 계정에 연결되어 Supabase를 통해 전달됩니다. 이 경로의 자료는 사용자 연결 데이터이며 익명 기여 데이터와 구분합니다. 앱이 전경에 있을 때 약 30초 간격, 화면 진입·전경 복귀 또는 사용자가 선택한 지금 동기화에서 처리합니다. 개인 AI API 키, 로그인 비밀 정보, 메뉴판 PIN과 생체인증 정보는 동기화하지 않습니다.</p>
+        <p>변경분과 사진 조각은 두 기기가 저장을 확인한 순번까지 서버에서 정리합니다. 확인 전에는 서버 접수 시점부터 최대 30일간 보관하고, 변경으로 확정되지 않은 사진 조각은 24시간 후 정리 대상이 됩니다. 만료 검사는 요청 시 및 5분 주기 작업으로 수행되므로 실제 정리에 짧은 지연이 생길 수 있습니다. 만료되면 기기 자료를 유지한 채 새 백업으로 다시 연결해야 합니다. 등록·연결 정보는 해당 기기 등록 해제 또는 회원 삭제 시 정리하며, 운영 백업 사본과 로그에는 아래 별도 보관 기준이 적용됩니다. 기기에서 연결을 해제하거나 앱을 삭제해도 다른 기기에 이미 전달한 자료가 자동 삭제되지는 않습니다.</p>
+        <p>시음 산지 지도는 사용자가 기록한 와인의 생산 국가·지역을 기기에 내장한 지도와 대조합니다. 지도 조회를 위해 현재 GPS 위치를 수집하거나 외부 지도 서버로 와인 기록을 보내지 않습니다. 선택한 기기 동기화·익명 데이터 제공 경로의 전송은 각각의 설명을 따릅니다.</p>
 
         <h3>4. 선택적 익명 와인·시음 데이터 제공</h3>
         <p>별도로 동의한 경우 일부 와인·시음 정보를 서비스 개선과 향후 와인 관련 기능 개발에 사용합니다. 이 동의는 AI 사진 전송·취향 분석·추천에 대한 동의가 아니며, AI 인증·지갑과 연결하지 않습니다.</p>
@@ -75,6 +82,8 @@
         <p>환율 조회에는 Frankfurter로 기준·대상 통화 코드를 보내며 와인명·가격·수량은 보내지 않습니다. 문의 메일에는 사용자가 보낸 이메일 주소와 본문·첨부 내용이 포함됩니다. 지원 페이지, 메모의 링크와 공유 대상을 외부에서 열면 해당 서비스의 정책도 적용됩니다.</p>
         <p>Android의 문자·QR 인식에는 Google ML Kit가 사용됩니다. 인식용 사진·영상과 인식 결과는 이 도구 자체가 Google 서버로 보내지 않고 기기에서 처리합니다. 다만 기기·앱 정보, 설치 단위 식별 정보, 처리 속도·설정·입출력 크기·기능 이벤트·오류 코드 등은 진단과 이용 분석을 위해 Google에 전송될 수 있습니다. 자세한 내용은 <a class="inline-link" href="https://developers.google.com/ml-kit/terms">ML Kit의 약관·개인정보 안내</a>와 <a class="inline-link" href="https://developers.google.com/ml-kit/android-data-disclosure">Android 데이터 처리 안내</a>를 참고해 주세요. 이는 사용자가 실행한 Gemini 라벨 사진 전송과 다른 처리입니다.</p>
 
+        <p>Android의 Google Play 서비스 Nearby SDK는 검색·연결 지연, 안정성·전송 속도와 기기 모델·국가·빌드 버전·앱 패키지명을 성능 개선용으로 처리할 수 있습니다. 이 기술 정보는 동기화하는 와인 본문과 구분됩니다. 기기의 Google 설정 &gt; 사용 및 진단에서 수집 여부를 관리할 수 있습니다. <a class="inline-link" href="https://developers.google.com/nearby/connections/overview#data_collection">Nearby Connections 데이터 수집 안내</a>를 참고하세요.</p>
+
         <h3>10. 통신 보안, 운영 기록과 국외 처리</h3>
         <p>앱과 서버·처리업체 간 전송에는 HTTPS/TLS를 사용합니다. 서비스 제공 과정에서 서버와 처리업체가 내용을 처리하며, 권한 있는 운영 담당자는 필요한 범위에서 저장 정보에 접근할 수 있습니다. AI 사진·결과와 크레딧 정보에 대한 공개 접근은 제한합니다.</p>
         <p>Supabase·Google 등은 서비스 운영과 보안·장애 대응을 위해 IP, 요청 시각, 인증 정보, 기기·앱 관련 기술 정보, 사용량과 오류 기록을 처리할 수 있습니다. 본문을 별도 저장하지 않는 기능이라도 이런 운영 기록까지 없다는 뜻은 아닙니다. 국외 처리 위치는 서비스 환경과 설정에 따라 달라지며 단일 국가에만 머무른다고 보장하지 않습니다. <a class="inline-link" href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq">Supabase의 데이터 위치·이전 안내</a>와 <a class="inline-link" href="https://supabase.com/legal">법률 문서</a>를 참고해 주세요. 구체적인 운영 지역·로그·백업 보관 설정과 관련 이전 안내는 공개 출시 전에 추가 확인이 필요합니다.</p>
@@ -105,7 +114,7 @@
 
       <section class="lang-block" lang="en">
         <h2>Privacy Policy</h2>
-        <p><strong>Updated:</strong> 2026-10-27</p>
+        <p><strong>Updated:</strong> 2026-11-30</p>
         <p class="notice"><strong>Accounts and deletion:</strong> registration is optional for free use. Supporting app versions offer Google/Apple sign-in. Request deletion in the app or authenticate with the same account on the <a class="inline-link" href="account-deletion.html">web deletion page</a>. New product sales are being prepared; check availability in the app.</p>
 
         <h3>1. Scope and service provider</h3>
@@ -113,13 +122,20 @@
         <p>The app does not automatically create a member account or AI wallet before sign-in. Device wines/photos and optional wine contributions are separate from membership.</p>
 
         <h3>2. On-device information and permissions</h3>
-        <p>Wines, cellars, levels and storage locations, purchase and wishlist information, tastings, remaining amounts, personal notes, photos, QR labels, settings, loading images, and saved taste analyses are kept on your device by default. These originals are not automatically backed up to our server or synchronized across devices. Only information needed by the features you separately run or consent to below is transmitted through each path.</p>
-        <p>Camera and photo access supports taking or choosing photos, QR scanning, and preparing label images. Android uses system photo or file pickers. Saving captured photos or QR images may require permission to save. Target-tasting notifications are scheduled locally without remote-push identifiers. The app does not request GPS location, contacts, microphone access, or advertising identifiers.</p>
+        <p>Wines, cellars, levels and storage locations, purchase and wishlist information, tastings, remaining amounts, personal notes, photos, QR labels, settings, loading images, and saved taste analyses are kept on your device by default. Signing in alone does not back up these originals to our server or send them to another device. From version 1.0.8, section 3-1 applies when you separately connect two devices for sync. Only information needed by the features you separately run or consent to below is transmitted through each path.</p>
+        <p>Camera and photo access supports taking or choosing photos, QR scanning, and preparing label images. Android uses system photo or file pickers. Saving captured photos or QR images may require permission to save. Target-tasting notifications are scheduled locally without remote-push identifiers. When you choose device transfer, iOS may request Bluetooth and local-network access; Android may request nearby-device, Wi-Fi and OS-dependent location permissions for discovery and direct transfer. The app does not use these permissions to collect GPS coordinates or movement history, and does not request contacts, microphone or advertising identifiers.</p>
         <p>Up to 20 recent unhandled errors are recorded locally with error type, origin, and stack information with local file paths removed. Error messages and user-entered values are excluded. These logs are neither automatically uploaded nor included in manual backups.</p>
 
         <h3>3. Backups, CSV, and user-directed sharing</h3>
         <p>Combined CSV exports may include wines, tastings, notes, purchase information, and wine storage locations, but not photo files, cellar structure, or app settings. Full manual backups may include records, settings, saved AI results, and photos and loading images you choose. External files follow the policies of your chosen storage location or recipient. Keep them securely and delete them separately when no longer needed.</p>
         <p>CSV and full backups exclude contribution-management credentials, AI authentication and wallet-recovery secrets, server credit balances, and grant or debit history. Restoring an app backup does not restore or roll back server credits or authentication state.</p>
+
+        <h3>3-1. Optional device sync — from version 1.0.8</h3>
+        <p>Sync starts only when you connect two devices signed in to the same OL~ WINE account. Registration or sign-in alone does not start it. It is separate from optional anonymous contributions and is not long-term server backup of your library.</p>
+        <p>The first backup, including photos, and any reconnection backup are transferred directly between devices as encrypted files. Apple devices use AirDrop or the system file picker; transfers involving Android use Google Nearby Connections. The server processes the member ID, an app-generated random device registration ID, platform, connection state, data fingerprints, revision and receipt acknowledgements, and transfer preparation information valid for 30 minutes. The registration ID is not a hardware serial number or advertising ID.</p>
+        <p>After connection, changed or deleted wine details and notes, purchase and wishlist information, tastings, cellars, layers and positions, volume adjustments, QR information, organization rules and newly referenced photos are linked to the member account and relayed through Supabase. This is user-linked data, separate from anonymous contributions. Processing runs about every 30 seconds while the app is in the foreground, on screen entry or return to the foreground, or when you choose Sync now. Personal AI API keys, login secrets, wine-menu PINs and biometric information are not synchronized.</p>
+        <p>Changes and photo chunks are cleared from the server through the revision acknowledged as saved by both devices. Until acknowledged, they remain for up to 30 days from server acceptance; photo chunks never committed to a change become eligible for cleanup after 24 hours. Expiry is checked on requests and by a five-minute job, so physical cleanup may be briefly delayed. After expiry, local data remains and a new direct backup is required to reconnect. Registration and connection information is removed on the relevant device deregistration or account deletion; operational backups and logs follow the separate retention rules below. Disconnecting a device or removing the app does not automatically delete copies already delivered to the other device.</p>
+        <p>The tasting atlas matches recorded wine origins against maps bundled on the device. Viewing maps does not collect your current GPS location or send wine records to an external map server. Transfers through optional sync and anonymous contributions follow their separate descriptions.</p>
 
         <h3>4. Optional anonymous wine and tasting contributions</h3>
         <p>With separate consent, selected wine and tasting information is used to improve the service and develop future wine features. This consent does not cover AI photo transmission, taste analysis, or recommendations. Contributions are not linked to AI authentication or wallets.</p>
@@ -158,6 +174,8 @@
         <p>Exchange-rate lookups send base and target currency codes to Frankfurter, not wine names, prices, or counts. Support emails contain the sender address, message, and attachments you provide. External support pages, links in notes, and sharing destinations also apply their own policies.</p>
         <p>Android text and QR recognition use Google ML Kit. The tool processes images/video and recognition results on-device rather than sending that content to Google. It may, however, transmit device/app information, per-installation identifiers, latency, configuration, input/output sizes, feature events, and error codes for diagnostics and usage analytics. See the <a class="inline-link" href="https://developers.google.com/ml-kit/terms">ML Kit terms and privacy guidance</a> and <a class="inline-link" href="https://developers.google.com/ml-kit/android-data-disclosure">Android data disclosures</a>. This is separate from the label-image transfer to Gemini that you initiate.</p>
 
+        <p>The Google Play services Nearby SDK on Android may collect discovery and connection latency, reliability, throughput, device model, country, build version and app package name for performance improvements. This technical information is distinct from the wine content being synchronized. Collection can be controlled in the device’s Google settings &gt; Usage &amp; diagnostics. See <a class="inline-link" href="https://developers.google.com/nearby/connections/overview#data_collection">Nearby Connections data collection</a>.</p>
+
         <h3>10. Transport security, operational records, and international processing</h3>
         <p>Transfers between the app, server, and providers use HTTPS/TLS. The server and providers process content to deliver the service, and authorized operators can access stored information as necessary. Public access to AI photos, results, and credit records is restricted.</p>
         <p>Supabase, Google, and other providers may process IP addresses, request times, authentication information, device/app technical information, usage, and errors for operation, security, and troubleshooting. Not separately retaining an input body does not mean there are no operational records. Processing locations depend on service configuration and are not guaranteed to remain in one country. See <a class="inline-link" href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq">Supabase's data-location and transfer guidance</a> and <a class="inline-link" href="https://supabase.com/legal">legal documents</a>. Specific operational regions, log/backup retention settings, and related transfer disclosures still require confirmation before public release.</p>
@@ -186,6 +204,6 @@
         <p>OL~ WINE is not directed at children and does not knowingly collect their personal information. This policy is updated when features, providers, retention, or deletion practices change. Send privacy and deletion inquiries to <a class="inline-link" href="mailto:olwine.service@gmail.com">olwine.service@gmail.com</a>. Do not email authentication tokens or wallet-recovery secrets.</p>
       </section>
     </main>
-    <footer class="footer"><div class="footer-inner"><p>© 2026 OL Wine Service. Last updated: 2026-10-27.</p></div></footer>
+    <footer class="footer"><div class="footer-inner"><p>© 2026 OL Wine Service. Last updated: 2026-11-30.</p></div></footer>
   </body>
 </html>

@@ -84,7 +84,8 @@ test('planned free trial is explicit and pseudonymous retention is disclosed in 
     assert.ok(html.includes('12 months'), file);
     assert.ok(html.includes('수령 확인값'), file);
     assert.ok(html.includes('pseudonymous, not anonymous'), file);
-    assert.ok(html.includes('Last updated: 2026-10-27'), file);
+    const date = file === 'terms.html' ? '2026-10-27' : '2026-11-30';
+    assert.ok(html.includes(`Last updated: ${date}`), file);
   }
   const support = read('support.html');
   assert.ok(support.includes('체험 신청 5크레딧'));
