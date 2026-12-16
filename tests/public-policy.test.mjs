@@ -84,7 +84,10 @@ test('planned free trial is explicit and pseudonymous retention is disclosed in 
     assert.ok(html.includes('12 months'), file);
     assert.ok(html.includes('수령 확인값'), file);
     assert.ok(html.includes('pseudonymous, not anonymous'), file);
-    const date = file === 'terms.html' ? '2026-10-27' : '2026-11-30';
+    const date = {
+      'privacy.html': '2026-12-16',
+      'terms.html': '2026-10-27',
+    }[file] ?? '2026-11-30';
     assert.ok(html.includes(`Last updated: ${date}`), file);
   }
   const support = read('support.html');
@@ -94,4 +97,22 @@ test('planned free trial is explicit and pseudonymous retention is disclosed in 
   assert.ok(support.includes('separate request'));
   const deletion = read('account-deletion.html');
   assert.ok(deletion.indexOf('id="account-delete-trial-notice"') < deletion.indexOf('id="account-delete-confirm"'));
+});
+
+test('label photo scope, receipt matching and AI routing are disclosed in both languages', () => {
+  const html = read('privacy.html');
+  const sections = html.split('<h3>5. ').slice(1).map(part => part.split('<h3>6. ')[0]);
+  assert.equal(sections.length, 2);
+  const expected = [
+    ['선택 영역을 잘라', '전체 사진 한 장', '각 영역의 좌표', '상품명 후보', '임시 식별자',
+     '와인 이외', '영수증 사진, 인식한 전체 원문', '결제 정보는 이 요청에 포함하지 않습니다',
+     'OL~ WINE 서버를 거쳐', '선택한 AI 제공사로 직접'],
+    ['crops the photo', 'entire photo', 'coordinates of each selected area', 'candidate product names',
+     'temporary item IDs', 'items other than wine', 'excludes the receipt image', 'payment details',
+     'through the OL~ WINE server', 'directly to your chosen provider'],
+  ];
+  expected.forEach((phrases, i) => {
+    for (const phrase of phrases) assert.ok(sections[i].includes(phrase), phrase);
+  });
+  assert.equal(html.match(/2026-12-16/g)?.length, 3);
 });
